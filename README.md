@@ -1,2 +1,2 @@
-# sotftex_agentics
-Curso Softex - TrendsIA para sistemas de agentes LLM
+# Curso Softex TrendsIA - Sistemas de agentes LLM
+---
